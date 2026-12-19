@@ -1,0 +1,41 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - VOICE_MODE=${VOICE_MODE:-}
+      - TWILIO_ACCOUNT_SID=${TWILIO_ACCOUNT_SID:-}
+      - TWILIO_AUTH_TOKEN=${TWILIO_AUTH_TOKEN:-}
+      - TWILIO_FROM=${TWILIO_FROM:-}
+      - TWILIO_API_KEY=${TWILIO_API_KEY:-}
+      - TWILIO_API_SECRET=${TWILIO_API_SECRET:-}
+      - DEMO_CALL_TO=${DEMO_CALL_TO:-}
+      - TWILIO_LIVE_CAPTIONS=${TWILIO_LIVE_CAPTIONS:-}
+      - CLOCK_MODE=${CLOCK_MODE:-}
+      - DESK_PHONE=${DESK_PHONE:-}
+      - GOOGLE_SITE_VERIFICATION=${GOOGLE_SITE_VERIFICATION:-}
+      - PUBLIC_URL=${PUBLIC_URL:-}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GEMINI_MODEL=${GEMINI_MODEL:-}
+      - GEMINI_THINKING=${GEMINI_THINKING:-}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - OPENAI_MODEL=${OPENAI_MODEL:-}
+      - LLM_LIVE=${LLM_LIVE:-}
+      - LLM_TIMEOUT_MS=${LLM_TIMEOUT_MS:-}
+      - LLM_LIVE_BUDGET_MS=${LLM_LIVE_BUDGET_MS:-}
+      - LLM_API_KEY=${LLM_API_KEY:-}
+      - LLM_MODEL=${LLM_MODEL:-}
+      - LLM_API_URL=${LLM_API_URL:-}
+      - UPSTASH_REDIS_REST_URL=${UPSTASH_REDIS_REST_URL:-}
+      - UPSTASH_REDIS_REST_TOKEN=${UPSTASH_REDIS_REST_TOKEN:-}
+      - KV_REST_API_URL=${KV_REST_API_URL:-}
+      - KV_REST_API_TOKEN=${KV_REST_API_TOKEN:-}
+      - VERCEL_ENV=${VERCEL_ENV:-}
+      - STORE_PREFIX=${STORE_PREFIX:-}
+    volumes:
+      - kindring_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  kindring_data:
