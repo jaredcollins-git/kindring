@@ -1,0 +1,20 @@
+'use strict';
+require('./helpers').intentSuite('tl', [
+  ['nainom ko na pero nahihilo ako', 'unwell'], ['masama po ang pakiramdam ko', 'unwell'], ['masakit ang ulo ko', 'unwell'],
+  ['dalawa po ang nainom ko', 'doubleDose'], ['nadoble ko po', 'doubleDose'],
+  ['huwag na po kayong tumawag', 'optOut'], ['ayoko na po ng tawag', 'optOut'],
+  ['gusto kong makausap ang nurse', 'wantPerson'], ['doktor po', 'wantPerson'],
+  ['maling numero po', 'wrongPerson'], ['wrong number po', 'wrongPerson'],
+  ['wala po siya dito', 'someoneElse'], ['natutulog po si nanay', 'someoneElse'],
+  ['magaling na ako, tumigil na ako', 'stopped'], ['hindi ko na po iniinom', 'stopped'],
+  ['hindi pa po ako kumakain', 'notEaten'], ['di pa ako kumain, after 20 minutes', 'notEaten', 20],
+  ['mamaya na lang po', 'later'], ['kalahating oras pa', 'later', 30], ['pagkatapos ng sampung minuto', 'later', 10], ['busy po ako ngayon', 'later'], ['isang oras', 'later', 60],
+  ['hindi pa po', 'notTaken'], ['nakalimutan ko po', 'notTaken'], ['hindi ko pa nainom', 'notTaken'], ['wala pa', 'notTaken'],
+  ['opo, nainom ko na po', 'taken'], ['nakainom na po ako', 'taken'], ['uminom na ako', 'taken'], ['nainom ko na kanina', 'taken'],
+  ['hindi po', 'no'], ['mali po', 'no'],
+  ['opo', 'yes'], ['oo', 'yes'], ['tama po', 'yes'], ['yes po', 'yes'],
+  ['sige po', 'goAhead'], ['ako nga po', 'goAhead'],
+  ['hindi ko po alam', 'unsure'], ['nainom ko na yata', 'unsure'],
+  ['para saan po ang gamot na ito', 'question'], ['puwede ba itong isabay sa kape', 'question'],
+  ['sino po ito', 'unclear'], ['hello', 'unclear'],
+]);
