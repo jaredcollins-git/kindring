@@ -1,0 +1,5 @@
+{
+  "framework": "express",
+  "regions": ["iad1"],
+  "buildCommand": "node scripts/copy-assets.js"
+}

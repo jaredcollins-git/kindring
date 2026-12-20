@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: kindring
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /healthz
+    envVars:
+      - key: PORT
+        value: "3000"
+      - key: DATA_DIR
+        value: /app/data
